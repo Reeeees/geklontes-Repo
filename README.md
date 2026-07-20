@@ -1,3 +1,4 @@
+HEAD
 # Spring Boot DevOps Course
 
 Dieses Repository ist eine einfache Kursanwendung fuer Umschuelerinnen und Umschueler.
@@ -50,3 +51,6 @@ curl -X POST http://localhost:8080/api/readings \
   -H "Content-Type: application/json" \
   -d '{"meterNumber":"M-100","oldCounter":100,"newCounter":135}'
 ```
+
+# geklontes-Repo
+ 398113e57a2836838d12ecb1c0c992ef476d3868
